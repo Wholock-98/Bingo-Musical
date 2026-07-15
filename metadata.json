@@ -1,0 +1,6 @@
+{
+  "name": "Bingo Musical",
+  "description": "Crea, gestiona e imprime tarjetas de Bingo de canciones a partir de listas preestablecidas o archivos CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
